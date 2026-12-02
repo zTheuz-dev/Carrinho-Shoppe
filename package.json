@@ -1,10 +1,10 @@
 {
-  "name": "node",
+  "name": "carrinho-shopee",
   "version": "1.0.0",
-  "description": "",
+  "description": "Carrinho de compras no terminal com JavaScript e módulos ES",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node src/index.js"
   },
   "keywords": [],
   "author": "Matheus-aguiar",

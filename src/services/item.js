@@ -6,7 +6,11 @@ async function createItem(name, price, quantity) {
     name,
     price,
     quantity,
-    subtotal: () => price * quantity,
+    // Usa this.quantity (e não a variável quantity) para o subtotal
+    // acompanhar a quantidade atual depois de removeItem
+    subtotal() {
+      return this.price * this.quantity;
+    },
   };
 }
 
